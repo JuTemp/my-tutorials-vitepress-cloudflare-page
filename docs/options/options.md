@@ -73,6 +73,13 @@ $$
 | Theta |         越平值绝对值越大          |        绝对值上升         |      绝对值上升      |
 | Vega  |            越平值越大             |           下降            |         下降         |
 
+![delta-call](./images/delta-call.png)
+![delta-put](./images/delta-put.png)
+![gamma](./images/gamma.png)
+![theta-call](./images/theta-call.png)
+![theta-put](./images/theta-put.png)
+![vega](./images/vega.png)
+
 ## 期权策略
 
 ### Long Call 买入看涨期权
